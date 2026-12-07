@@ -1,0 +1,24 @@
+{
+  "name": "图谜成语屋 · 看图猜成语",
+  "short_name": "图谜成语屋",
+  "description": "一张图，猜一个成语。每回合 10 题，每题 60 秒。",
+  "lang": "zh-CN",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F2E8",
+  "theme_color": "#F7F2E8",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
